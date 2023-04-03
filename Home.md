@@ -4,7 +4,7 @@ Welcome to the Elderly-Monitoring-System wiki!
 ![](https://github.com/saimoon-oman/Elderly-Monitoring-System/blob/master/screenshot/har.jpg)
 
 ## Work flow
-![](https://github.com/saimoon-oman/Elderly-Monitoring-System/tree/master/screenshot/work_flow.png)
+![](https://github.com/saimoon-oman/Elderly-Monitoring-System/blob/master/screenshot/work_flow.png)
 
 ## Storyboard
-![](https://github.com/saimoon-oman/Elderly-Monitoring-System/tree/master/screenshot/storyboard_ems.png)
+![](https://github.com/saimoon-oman/Elderly-Monitoring-System/blob/master/screenshot/storyboard_ems.png)
